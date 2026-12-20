@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chúc Mừng Sinh Nhật Mẹ Nguyễn Thị Hương • 20/12/1987</title>
+
+  <!-- Google Fonts hỗ trợ đầy đủ tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Dancing+Script:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pine: {
+              dark: '#113022',
+              DEFAULT: '#1b4332',
+              light: '#275943'
+            },
+            cranberry: {
+              DEFAULT: '#8b1e24',
+              light: '#a4242c',
+              dark: '#661318'
+            },
+            gold: {
+              DEFAULT: '#d4af37',
+              light: '#f0d78c',
+              soft: '#e8d59b'
+            },
+            parchment: {
+              DEFAULT: '#fdf8f0',
+              warm: '#f5ead7',
+              border: '#e5d5bc'
+            },
+            ink: '#2e1f19'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            script: ['"Dancing Script"', 'cursive'],
+            body: ['"Lora"', 'serif'],
+            sans: ['"Be Vietnam Pro"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Nền chuyển sắc xanh thông trầm ấm áp */
+    body {
+      background: radial-gradient(circle at top center, #204d39 0%, #163829 45%, #0e241b 100%);
+      color: #fdf8f0;
+      font-family: 'Lora', serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Dây đèn Noel lấp lánh trên cùng */
+    .fairy-lights {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 36px;
+      z-index: 40;
+      pointer-events: none;
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      padding: 0 8px;
+      overflow: hidden;
+    }
+
+    .fairy-wire {
+      position: absolute;
+      top: -12px;
+      left: -5%;
+      width: 110%;
+      height: 26px;
+      border-bottom: 2px solid rgba(212, 175, 55, 0.35);
+      border-radius: 50%;
+    }
+
+    .bulb {
+      width: 10px;
+      height: 14px;
+      border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+      position: relative;
+      margin-top: 10px;
+      animation: twinkle 2.4s infinite ease-in-out alternate;
+    }
+
+    .bulb::before {
+      content: '';
+      position: absolute;
+      top: -4px;
+      left: 2px;
+      width: 6px;
+      height: 4px;
+      background: #2f2a24;
+      border-radius: 2px 2px 0 0;
+    }
+
+    .bulb.gold {
+      background: #f6dc88;
+      box-shadow: 0 0 10px 3px rgba(240, 215, 140, 0.75);
+    }
+
+    .bulb.red {
+      background: #d94a51;
+      box-shadow: 0 0 10px 3px rgba(217, 74, 81, 0.65);
+      animation-delay: 0.7s;
+    }
+
+    .bulb.warm {
+      background: #fff2cc;
+      box-shadow: 0 0 12px 3px rgba(255, 242, 204, 0.8);
+      animation-delay: 1.3s;
+    }
+
+    @keyframes twinkle {
+      0% { opacity: 0.5; transform: scale(0.92); }
+      100% { opacity: 1; transform: scale(1.08); }
+    }
+
+    /* Canvas tuyết rơi và pháo giấy */
+    #snow-canvas, #confetti-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    #snow-canvas { z-index: 1; }
+    #confetti-canvas { z-index: 60; }
+
+    /* Hộp quà Noel mở đầu */
+    .gift-scene {
+      perspective: 900px;
+    }
+
+    .gift-box-wrapper {
+      position: relative;
+      width: 190px;
+      height: 170px;
+      cursor: pointer;
+      animation: giftFloat 2.8s ease-in-out infinite;
+      transition: transform 0.3s ease;
+    }
+
+    .gift-box-wrapper:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes giftFloat {
+      0%, 100% { transform: translateY(0) rotate(-1deg); }
+      50% { transform: translateY(-8px) rotate(1deg); }
+    }
+
+    .gift-glow {
+      position: absolute;
+      inset: -35px;
+      background: radial-gradient(circle, rgba(240, 215, 140, 0.42) 0%, rgba(212, 175, 55, 0) 70%);
+      border-radius: 50%;
+      animation: pulseGlow 2.5s infinite ease-in-out;
+      pointer-events: none;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(0.95); opacity: 0.7; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+
+    .gift-base {
+      position: absolute;
+      bottom: 0;
+      left: 15px;
+      width: 160px;
+      height: 120px;
+      background: linear-gradient(135deg, #a4242c 0%, #8b1e24 60%, #661318 100%);
+      border-radius: 8px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45), inset 0 2px 10px rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      overflow: hidden;
+    }
+
+    .gift-ribbon-v {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 28px;
+      height: 100%;
+      background: linear-gradient(90deg, #b89128 0%, #f0d78c 45%, #d4af37 100%);
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .gift-ribbon-h {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      width: 100%;
+      height: 22px;
+      background: linear-gradient(180deg, #f0d78c 0%, #d4af37 55%, #b89128 100%);
+    }
+
+    .gift-lid {
+      position: absolute;
+      top: 22px;
+      left: 5px;
+      width: 180px;
+      height: 40px;
+      background: linear-gradient(135deg, #b32831 0%, #8b1e24 70%, #6b151a 100%);
+      border-radius: 8px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.8s ease;
+      transform-origin: left bottom;
+      z-index: 3;
+    }
+
+    .gift-lid .gift-ribbon-v {
+      width: 28px;
+      height: 100%;
+    }
+
+    .gift-bow {
+      position: absolute;
+      top: -28px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90px;
+      height: 36px;
+      z-index: 4;
+    }
+
+    .bow-loop {
+      position: absolute;
+      width: 44px;
+      height: 32px;
+      border: 7px solid #f0d78c;
+      border-radius: 50% 50% 0 50%;
+      background: rgba(212, 175, 55, 0.15);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .bow-loop.left {
+      left: 2px;
+      transform: rotate(-18deg);
+    }
+
+    .bow-loop.right {
+      right: 2px;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(18deg);
+    }
+
+    .bow-knot {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 22px;
+      height: 22px;
+      background: radial-gradient(circle at 35% 35%, #fff2cc, #d4af37 65%, #9e7b1b);
+      border-radius: 50%;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    .gift-box-wrapper.opened {
+      animation: none;
+    }
+
+    .gift-box-wrapper.opened .gift-lid {
+      transform: translate(-35px, -110px) rotate(-38deg);
+      opacity: 0;
+    }
+
+    /* Ngọn lửa nến & khói */
+    .candle-flame {
+      transform-origin: center bottom;
+      animation: flicker 1.1s infinite ease-in-out alternate;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    @keyframes flicker {
+      0% { transform: scale(1) rotate(-2deg); opacity: 0.95; }
+      50% { transform: scale(1.06, 0.96) rotate(2deg); opacity: 1; }
+      100% { transform: scale(0.95, 1.08) rotate(-1deg); opacity: 0.9; }
+    }
+
+    .candle-flame.extinguished {
+      opacity: 0;
+      transform: scale(0.2);
+      animation: none;
+    }
+
+    .smoke-puff {
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .smoke-puff.active {
+      animation: riseSmoke 2.2s ease-out forwards;
+    }
+
+    @keyframes riseSmoke {
+      0% { opacity: 0; transform: translateY(0) scale(0.6); }
+      20% { opacity: 0.7; }
+      100% { opacity: 0; transform: translateY(-48px) translateX(10px) scale(2); }
+    }
+
+    /* Hiệu ứng phong bì thư tay */
+    .envelope-container {
+      perspective: 1000px;
+    }
+
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1), z-index 0.2s linear 0.4s;
+    }
+
+    .envelope-open .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    .letter-paper {
+      background-color: #fdf8f0;
+      background-image: repeating-linear-gradient(
+        transparent,
+        transparent 31px,
+        rgba(139, 30, 36, 0.08) 32px
+      );
+      line-height: 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Polaroid Gallery */
+    .polaroid {
+      background: #fdf8f0;
+      padding: 12px 12px 20px 12px;
+      border-radius: 6px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32), 0 0 0 1px rgba(212, 175, 55, 0.28);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      position: relative;
+    }
+
+    .polaroid:hover {
+      transform: translateY(-8px) rotate(0deg) scale(1.02) !important;
+      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.48), 0 0 0 1.5px rgba(212, 175, 55, 0.65);
+      z-index: 10;
+    }
+
+    .washi-tape {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 82px;
+      height: 22px;
+      background: repeating-linear-gradient(
+        45deg,
+        rgba(139, 30, 36, 0.82),
+        rgba(139, 30, 36, 0.82) 8px,
+        rgba(240, 215, 140, 0.72) 8px,
+        rgba(240, 215, 140, 0.72) 12px
+      );
+      opacity: 0.92;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      border-radius: 2px;
+    }
+
+    .washi-tape.green {
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(27, 67, 50, 0.88),
+        rgba(27, 67, 50, 0.88) 8px,
+        rgba(212, 175, 55, 0.7) 8px,
+        rgba(212, 175, 55, 0.7) 12px
+      );
+      transform: translateX(-50%) rotate(2.5deg);
+    }
+
+    /* Hiệu ứng tim bay */
+    .floating-heart {
+      position: fixed;
+      pointer-events: none;
+      z-index: 70;
+      animation: floatUpHeart 2.4s ease-out forwards;
+    }
+
+    @keyframes floatUpHeart {
+      0% {
+        opacity: 1;
+        transform: translateY(0) scale(0.7) rotate(0deg);
+      }
+      50% {
+        opacity: 0.95;
+        transform: translateY(-130px) scale(1.2) rotate(12deg);
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-280px) scale(0.9) rotate(-14deg);
+      }
+    }
+
+    /* Viền vàng trang trí */
+    .gold-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+    .gold-divider::before,
+    .gold-divider::after {
+      content: '';
+      height: 1px;
+      width: 72px;
+      background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-cranberry selection:text-parchment">
+  <!-- Dây đèn Noel lấp lánh -->
+  <div class="fairy-lights" aria-hidden="true">
+    <div class="fairy-wire"></div>
+    <span class="bulb gold"></span>
+    <span class="bulb red"></span>
+    <span class="bulb warm"></span>
+    <span class="bulb gold"></span>
+    <span class="bulb red"></span>
+    <span class="bulb warm"></span>
+    <span class="bulb gold"></span>
+    <span class="bulb red"></span>
+    <span class="bulb warm"></span>
+    <span class="bulb gold"></span>
+    <span class="bulb red"></span>
+    <span class="bulb warm"></span>
+    <span class="bulb gold hidden sm:inline-block"></span>
+    <span class="bulb red hidden sm:inline-block"></span>
+    <span class="bulb warm hidden md:inline-block"></span>
+    <span class="bulb gold hidden md:inline-block"></span>
+  </div>
+
+  <!-- Canvas tuyết rơi & pháo giấy -->
+  <canvas id="snow-canvas"></canvas>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Nút bật/tắt hộp nhạc góc trên phải -->
+  <button
+    id="music-toggle"
+    type="button"
+    aria-label="Bật hoặc tắt nhạc hộp âm thanh"
+    class="fixed top-9 right-4 sm:right-6 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-pine-dark/80 backdrop-blur-md border border-gold/50 text-gold-light text-xs sm:text-sm font-sans shadow-lg hover:bg-cranberry transition-all duration-300"
+  >
+    <span id="music-icon" class="text-base">🎵</span>
+    <span id="music-label" class="hidden sm:inline">Bật nhạc</span>
+  </button>
+
+  <!-- ================= MÀN HÌNH 1: HỘP QUÀ BÍ MẬT ================= -->
+  <div
+    id="gift-overlay"
+    class="fixed inset-0 z-40 flex flex-col items-center justify-center px-6 text-center transition-all duration-1000"
+    style="background: radial-gradient(circle at center, #204c38 0%, #113022 55%, #0b2017 100%);"
+  >
+    <div class="mb-3 text-gold-light/90 text-xs sm:text-sm tracking-[0.25em] uppercase font-sans">
+      20 • 12 • 1987 — Mùa đông dịu dàng nhất năm
+    </div>
+
+    <h1 class="font-serif text-3xl sm:text-5xl text-parchment font-semibold tracking-wide mb-2">
+      Món Quà Nhỏ Gửi Mẹ
+    </h1>
+    <p class="font-script text-2xl sm:text-3xl text-gold-light mb-12">
+      Cô giáo Nguyễn Thị Hương
+    </p>
+
+    <!-- Hộp quà Noel -->
+    <div class="gift-scene mb-10">
+      <div id="gift-box" class="gift-box-wrapper" role="button" tabindex="0" aria-label="Chạm để mở hộp quà">
+        <div class="gift-glow"></div>
+        <div class="gift-lid">
+          <div class="gift-ribbon-v"></div>
+          <div class="gift-bow">
+            <div class="bow-loop left"></div>
+            <div class="bow-loop right"></div>
+            <div class="bow-knot"></div>
+          </div>
+        </div>
+        <div class="gift-base">
+          <div class="gift-ribbon-v"></div>
+          <div class="gift-ribbon-h"></div>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-parchment-warm/90 text-base sm:text-lg italic max-w-md mb-6">
+      Mẹ yêu chạm vào hộp quà để mở bất ngờ nhé!
+    </p>
+
+    <button
+      id="open-gift-btn"
+      type="button"
+      class="px-7 py-3 rounded-full bg-gradient-to-r from-cranberry to-cranberry-light border border-gold/60 text-parchment font-sans font-medium text-sm sm:text-base shadow-xl hover:scale-105 active:scale-95 transition-all duration-300"
+    >
+      ✨ Mở Hộp Quà Ngay
+    </button>
+  </div>
+
+  <!-- ================= NỘI DUNG CHÍNH TRANG THIỆP ================= -->
+  <main id="main-content" class="relative z-10 opacity-0 translate-y-6 transition-all duration-1000 hidden">
+    <!-- 2. HERO CHÚC MỪNG SINH NHẬT -->
+    <section class="min-h-[82vh] flex flex-col items-center justify-center text-center px-5 pt-24 pb-14 max-w-4xl mx-auto">
+      <!-- Huy hiệu nhỏ -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold/55 bg-pine-dark/65 backdrop-blur-sm text-gold-light text-xs sm:text-sm font-sans tracking-wider mb-6 shadow-md">
+        <span>🎄</span>
+        <span>Mừng Sinh Nhật Tuổi 39 • 20/12/1987 – 20/12/2026</span>
+        <span>✨</span>
+      </div>
+
+      <!-- Tiêu đề lớn -->
+      <h1 class="font-serif text-4xl sm:text-6xl font-bold text-parchment leading-tight drop-shadow-md">
+        Chúc Mừng Sinh Nhật<br />Mẹ Yêu
+      </h1>
+
+      <div class="font-script text-4xl sm:text-6xl text-gold-light mt-3 mb-6 drop-shadow">
+        Nguyễn Thị Hương
+      </div>
+
+      <div class="gold-divider mb-7">
+        <span class="text-gold text-lg">❄</span>
+      </div>
+
+      <!-- Câu đề từ giàu chất thơ -->
+      <blockquote class="max-w-2xl text-base sm:text-xl text-parchment-warm/95 italic leading-relaxed px-2">
+        “Giữa tiết trời se lạnh của mùa Giáng Sinh, nụ cười của mẹ chính là ngọn lửa ấm áp nhất —
+        người cô giáo dịu dàng trên bục giảng và là áng văn đẹp nhất trong cuộc đời chúng con.”
+      </blockquote>
+
+      <!-- Mũi tên cuộn nhẹ -->
+      <a
+        href="#cake-section"
+        class="mt-12 inline-flex flex-col items-center text-gold-light/85 hover:text-gold-light text-xs font-sans tracking-widest uppercase transition-colors"
+      >
+        <span>Thổi nến cùng cả nhà</span>
+        <span class="mt-2 animate-bounce text-lg">↓</span>
+      </a>
+    </section>
+
+    <!-- 3. BÁNH KEM GIÁNG SINH & THỔI NẾN -->
+    <section id="cake-section" class="px-5 py-14 sm:py-20 max-w-3xl mx-auto text-center">
+      <div class="rounded-3xl bg-pine-dark/70 backdrop-blur-md border border-gold/35 shadow-2xl p-7 sm:p-12">
+        <p class="font-script text-2xl sm:text-3xl text-gold-light mb-1">Điều ước tuổi 39</p>
+        <h2 class="font-serif text-2xl sm:text-4xl text-parchment font-semibold mb-3">
+          Bánh Kem Giáng Sinh Của Mẹ
+        </h2>
+        <p class="text-parchment-warm/85 text-sm sm:text-base mb-8 max-w-lg mx-auto">
+          Mẹ hãy nhắm mắt lại, ước một điều thật đẹp rồi chạm vào ngọn nến (hoặc bấm nút bên dưới) nhé!
+        </p>
+
+        <!-- SVG Bánh Kem Noel tinh tế -->
+        <div class="flex justify-center mb-8">
+          <svg
+            id="cake-svg"
+            viewBox="0 0 280 230"
+            class="w-64 sm:w-72 h-auto cursor-pointer select-none"
+            role="button"
+            aria-label="Chạm vào nến để thổi nến"
+          >
+            <!-- Đĩa bánh -->
+            <ellipse cx="140" cy="202" rx="115" ry="18" fill="#d4af37" opacity="0.35" />
+            <ellipse cx="140" cy="198" rx="106" ry="14" fill="#f5ead7" />
+            <ellipse cx="140" cy="196" rx="92" ry="10" fill="#e6d6bc" />
+
+            <!-- Thân bánh dưới (đỏ nhung) -->
+            <rect x="60" y="130" width="160" height="64" rx="12" fill="#8b1e24" />
+            <rect x="60" y="130" width="160" height="14" rx="6" fill="#a4242c" />
+
+            <!-- Kem tuyết chảy trên tầng dưới -->
+            <path
+              d="M60 138 Q72 156 84 140 Q98 160 112 140 Q126 158 140 140 Q154 162 168 140 Q182 158 196 140 Q208 156 220 138 L220 130 L60 130 Z"
+              fill="#fdf8f0"
+            />
+
+            <!-- Thân bánh trên -->
+            <rect x="82" y="88" width="116" height="44" rx="10" fill="#1b4332" />
+            <path
+              d="M82 96 Q94 112 106 98 Q118 115 130 98 Q142 114 154 98 Q166 114 178 98 Q188 112 198 96 L198 88 Q198 80 188 80 L92 80 Q82 80 82 88 Z"
+              fill="#fdf8f0"
+            />
+
+            <!-- Trang trí lá nhựa ruồi & quả châu đỏ -->
+            <g transform="translate(140, 168)">
+              <ellipse cx="-14" cy="0" rx="10" ry="5" fill="#275943" transform="rotate(-25 -14 0)" />
+              <ellipse cx="14" cy="0" rx="10" ry="5" fill="#275943" transform="rotate(25 14 0)" />
+              <circle cx="0" cy="-2" r="5" fill="#f0d78c" />
+              <circle cx="-6" cy="4" r="4.5" fill="#d4af37" />
+              <circle cx="6" cy="4" r="4.5" fill="#d4af37" />
+            </g>
+
+            <!-- Quả mọng nhỏ trên đỉnh bánh -->
+            <circle cx="102" cy="84" r="4.5" fill="#a4242c" />
+            <circle cx="178" cy="84" r="4.5" fill="#a4242c" />
+            <circle cx="140" cy="82" r="4" fill="#d4af37" />
+
+            <!-- Nến số 3 và số 9 -->
+            <g transform="translate(118, 42)">
+              <rect x="0" y="10" width="12" height="32" rx="4" fill="#fdf8f0" stroke="#d4af37" stroke-width="1.5" />
+              <path d="M0 20 L12 16 M0 29 L12 25" stroke="#a4242c" stroke-width="2" />
+              <line x1="6" y1="10" x2="6" y2="4" stroke="#2e1f19" stroke-width="2" />
+              <path
+                class="candle-flame"
+                d="M6 -14 C12 -6 12 2 6 5 C0 2 0 -6 6 -14 Z"
+                fill="#f0d78c"
+              />
+              <path
+                class="candle-flame"
+                d="M6 -8 C9 -3 9 1 6 3 C3 1 3 -3 6 -8 Z"
+                fill="#fff6d6"
+              />
+              <circle class="smoke-puff" cx="6" cy="0" r="5" fill="#e6e6e6" />
+            </g>
+
+            <g transform="translate(150, 42)">
+              <rect x="0" y="10" width="12" height="32" rx="4" fill="#fdf8f0" stroke="#d4af37" stroke-width="1.5" />
+              <path d="M0 20 L12 16 M0 29 L12 25" stroke="#a4242c" stroke-width="2" />
+              <line x1="6" y1="10" x2="6" y2="4" stroke="#2e1f19" stroke-width="2" />
+              <path
+                class="candle-flame"
+                d="M6 -14 C12 -6 12 2 6 5 C0 2 0 -6 6 -14 Z"
+                fill="#f0d78c"
+              />
+              <path
+                class="candle-flame"
+                d="M6 -8 C9 -3 9 1 6 3 C3 1 3 -3 6 -8 Z"
+                fill="#fff6d6"
+              />
+              <circle class="smoke-puff" cx="6" cy="0" r="5" fill="#e6e6e6" />
+            </g>
+
+            <!-- Huy hiệu số 39 nhỏ trên thân bánh -->
+            <text
+              x="140"
+              y="122"
+              text-anchor="middle"
+              fill="#f0d78c"
+              font-family="Playfair Display, serif"
+              font-weight="700"
+              font-size="16"
+              letter-spacing="2"
+            >
+              39
+            </text>
+          </svg>
+        </div>
+
+        <!-- Nút điều khiển nến -->
+        <div class="flex flex-wrap justify-center gap-3">
+          <button
+            id="blow-btn"
+            type="button"
+            class="px-6 py-3 rounded-full bg-gradient-to-r from-cranberry to-cranberry-light border border-gold/60 text-parchment font-sans font-medium text-sm sm:text-base shadow-lg hover:scale-105 active:scale-95 transition-all"
+          >
+            🎂 Ước một điều &amp; Thổi nến nhé mẹ
+          </button>
+          <button
+            id="relight-btn"
+            type="button"
+            class="hidden px-5 py-3 rounded-full bg-pine-light/80 border border-gold/50 text-gold-light font-sans text-sm hover:bg-pine-light transition-all"
+          >
+            ✨ Thắp lại nến
+          </button>
+        </div>
+
+        <!-- Lời chúc sau khi thổi nến -->
+        <div
+          id="wish-message"
+          class="hidden mt-8 p-5 sm:p-6 rounded-2xl bg-parchment text-ink border border-gold/60 shadow-inner transition-all duration-700"
+        >
+          <p class="font-script text-2xl sm:text-3xl text-cranberry mb-2">Lời chúc của cả nhà</p>
+          <p class="text-sm sm:text-base leading-relaxed">
+            “Điều ước của cả nhà mình thật giản dị: Mong mẹ luôn khỏe mạnh, bình an,
+            ít thức khuya soạn giáo án và mãi giữ nụ cười rạng rỡ như hôm nay!”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PHONG THƯ TAY GỬI MẸ (SÁP NIÊM PHONG ĐỎ) -->
+    <section id="letter-section" class="px-5 py-14 sm:py-20 max-w-3xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="font-script text-2xl sm:text-3xl text-gold-light mb-1">Đôi dòng tâm tình</p>
+        <h2 class="font-serif text-3xl sm:text-4xl text-parchment font-semibold">
+          Bức Thư Tay Gửi Mẹ
+        </h2>
+        <p class="text-parchment-warm/80 text-sm sm:text-base mt-2">
+          Chạm vào con dấu sáp đỏ để mở thư nhé mẹ
+        </p>
+      </div>
+
+      <!-- Khung phong bì -->
+      <div id="envelope-wrapper" class="envelope-container max-w-xl mx-auto">
+        <div
+          id="envelope-card"
+          role="button"
+          tabindex="0"
+          aria-label="Mở phong thư gửi mẹ"
+          class="relative bg-parchment-warm rounded-2xl shadow-2xl border border-gold/50 cursor-pointer overflow-hidden transition-all duration-500 hover:shadow-[0_24px_60px_rgba(0,0,0,0.45)]"
+        >
+          <!-- Nắp phong bì -->
+          <div class="relative h-44 sm:h-48 flex flex-col items-center justify-center px-6 text-center bg-gradient-to-b from-[#efe1ca] to-[#f5ead7]">
+            <!-- Đường chéo trang trí phong bì -->
+            <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 400 200" preserveAspectRatio="none">
+              <path d="M0 0 L200 115 L400 0" fill="none" stroke="rgba(139,30,36,0.16)" stroke-width="2" />
+              <path d="M0 200 L165 95 M400 200 L235 95" fill="none" stroke="rgba(139,30,36,0.12)" stroke-width="1.5" />
+            </svg>
+
+            <span class="relative z-10 font-serif text-sm tracking-[0.2em] uppercase text-ink/70 mb-2">
+              Kính gửi mẹ yêu
+            </span>
+            <p class="relative z-10 font-script text-3xl text-cranberry mb-4">
+              Cô Nguyễn Thị Hương
+            </p>
+
+            <!-- Con dấu sáp đỏ hình trái tim + bút lông vũ -->
+            <div
+              id="wax-seal"
+              class="relative z-10 w-16 h-16 rounded-full bg-gradient-to-br from-cranberry-light via-cranberry to-cranberry-dark border-2 border-gold/70 shadow-lg flex items-center justify-center hover:scale-110 transition-transform duration-300"
+            >
+              <span class="text-gold-light text-2xl" title="Chạm để mở thư">✒️</span>
+            </div>
+          </div>
+
+          <div class="bg-pine/10 py-3 text-center text-xs sm:text-sm font-sans text-ink/80 tracking-wide">
+            <span id="envelope-hint">Nhấn vào đây để mở lá thư yêu thương</span>
+          </div>
+        </div>
+
+        <!-- Nội dung lá thư (mở trượt xuống) -->
+        <div
+          id="letter-content"
+          class="hidden mt-6 letter-paper rounded-2xl p-6 sm:p-10 text-ink border border-gold/55"
+        >
+          <div class="flex justify-between items-center border-b border-cranberry/20 pb-3 mb-5">
+            <span class="text-xs font-sans uppercase tracking-widest text-cranberry/80">
+              Hà Nội, ngày 20 tháng 12 năm 2026
+            </span>
+            <span class="text-lg">🌿</span>
+          </div>
+
+          <h3 class="font-script text-3xl text-cranberry mb-4">
+            Gửi mẹ,
+          </h3>
+
+          <div class="space-y-4 text-sm sm:text-base text-ink/95 text-justify">
+            <p>
+              Mẹ ơi, sinh nhật của mẹ luôn rơi đúng vào những ngày cuối năm se lạnh, cận kề mùa Giáng Sinh an lành.
+              Thế nhưng lạ thay, chỉ cần có mẹ ở nhà, dẫu ngoài trời có gió đông thổi qua thì mái ấm của gia đình mình
+              lúc nào cũng ngập tràn nắng ấm và hương cơm thơm lành.
+            </p>
+            <p>
+              Chúng con luôn thầm biết ơn vì được lớn lên trong vòng tay của một người mẹ tuyệt vời — một cô giáo dạy Văn
+              tận tụy. Nhìn bóng mẹ cặm cụi bên trang giáo án những đêm khuya, bụi phấn trắng vương trên tà áo và giọng giảng
+              trầm ấm đưa bao thế hệ học trò chạm tới vẻ đẹp của câu chữ, chúng con hiểu rằng mẹ không chỉ dạy học trò yêu
+              văn chương, mà còn dạy chính các con biết sống nhân hậu, sâu sắc và yêu thương chân thành.
+            </p>
+            <p>
+              Cảm ơn mẹ vì suốt những năm tháng qua luôn tần tảo lo lắng cho bố và ba chị em/anh em chúng con,
+              luôn bao dung và là điểm tựa dịu dàng nhất mỗi khi cả nhà trở về.
+            </p>
+            <p>
+              Bước sang tuổi 39 thật rực rỡ, chúng con chỉ mong mẹ luôn mạnh khỏe, bình an, ít thức khuya chấm bài,
+              có thật nhiều niềm vui trong từng tiết dạy và mãi giữ nụ cười trẻ trung, hạnh phúc bên gia đình mình.
+            </p>
+          </div>
+
+          <div class="mt-8 text-right">
+            <p class="font-script text-2xl sm:text-3xl text-cranberry">
+              Cả nhà và các con yêu mẹ thật nhiều!
+            </p>
+            <p class="text-xs sm:text-sm font-sans text-ink/70 mt-1">
+              Giáng Sinh &amp; Sinh Nhật 2026 ❤️
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ALBUM ẢNH KỶ NIỆM POLAROID (ĐỦ 9 ẢNH GỐC) -->
+    <section id="gallery-section" class="px-5 py-14 sm:py-20 max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="font-script text-2xl sm:text-3xl text-gold-light mb-1">Khoảnh khắc gia đình</p>
+        <h2 class="font-serif text-3xl sm:text-4xl text-parchment font-semibold mb-3">
+          Những Trang Hồi Ức Đẹp Nhất
+        </h2>
+        <div class="gold-divider">
+          <span class="text-gold text-base">✦</span>
+        </div>
+        <p class="text-parchment-warm/80 text-sm sm:text-base mt-3">
+          Chạm vào từng tấm ảnh để xem trọn vẹn kỷ niệm nhé mẹ
+        </p>
+      </div>
+
+      <!-- Lưới Polaroid responsive -->
+      <div id="polaroid-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
+        <!-- JS sẽ render đúng 9 ảnh vào đây -->
+      </div>
+    </section>
+
+    <!-- 6. GÓC THẢ TIM GỬI MẸ -->
+    <section class="px-5 py-14 sm:py-20 max-w-2xl mx-auto text-center">
+      <div class="rounded-3xl bg-pine-dark/70 backdrop-blur-md border border-gold/35 p-8 sm:p-10 shadow-2xl">
+        <p class="font-script text-2xl sm:text-3xl text-gold-light mb-2">Góc nhỏ yêu thương</p>
+        <p id="love-quote" class="text-base sm:text-lg text-parchment italic min-h-[3.5rem] flex items-center justify-center mb-6">
+          “Cả nhà thương mẹ nhất trên đời!”
+        </p>
+
+        <button
+          id="love-btn"
+          type="button"
+          class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-cranberry to-cranberry-light border border-gold/65 text-parchment font-sans font-medium text-sm sm:text-base shadow-xl hover:scale-105 active:scale-95 transition-all"
+        >
+          <span>Gửi ngàn yêu thương tới mẹ</span>
+          <span>❤️</span>
+        </button>
+
+        <p class="mt-4 text-xs sm:text-sm font-sans text-gold-light/90">
+          Đã gửi <strong id="love-count" class="text-parchment text-base">39</strong> trái tim yêu thương tới mẹ
+        </p>
+      </div>
+    </section>
+
+    <!-- CHÂN TRANG -->
+    <footer class="border-t border-gold/25 bg-pine-dark/60 py-8 px-5 text-center text-xs sm:text-sm font-sans text-parchment-warm/75">
+      <p>
+        Món quà nhỏ làm bằng cả trái tim • Dành tặng mẹ <strong class="text-gold-light">Nguyễn Thị Hương (20/12/1987)</strong>
+      </p>
+      <p class="mt-1 font-script text-xl text-gold-light/90">
+        Merry Christmas &amp; Happy Birthday!
+      </p>
+    </footer>
+  </main>
+
+  <!-- ================= LIGHTBOX XEM ẢNH PHÓNG TO ================= -->
+  <div
+    id="lightbox"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4 sm:p-8"
+    role="dialog"
+    aria-modal="true"
+  >
+    <button
+      id="lightbox-close"
+      type="button"
+      aria-label="Đóng xem ảnh"
+      class="absolute top-5 right-5 w-11 h-11 rounded-full bg-parchment/15 border border-gold/50 text-parchment text-2xl flex items-center justify-center hover:bg-cranberry transition-colors"
+    >
+      ×
+    </button>
+
+    <div class="max-w-4xl w-full flex flex-col items-center">
+      <div class="w-full max-h-[75vh] flex items-center justify-center rounded-xl overflow-hidden bg-pine-dark/40 border border-gold/30 p-2">
+        <img
+          id="lightbox-img"
+          src=""
+          alt="Ảnh kỷ niệm gia đình"
+          class="max-h-[72vh] w-auto max-w-full object-contain rounded-lg"
+        />
+      </div>
+      <p id="lightbox-caption" class="mt-4 text-center text-parchment font-body italic text-base sm:text-lg max-w-2xl px-2"></p>
+    </div>
+  </div>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+    // Danh sách chính xác 9 file ảnh gốc theo yêu cầu
+    const PHOTOS = [
+      {
+        src: 'F6F35A35-E77A-4E86-859D-559DADA6B8E5.png',
+        caption: 'Ngày con còn bé xíu trong vòng tay mẹ — nơi bình yên nhất cuộc đời.',
+        rotate: '-2deg',
+        tape: ''
+      },
+      {
+        src: '23437470-D17C-42F2-9BC1-5CE482EC085A.png',
+        caption: 'Mùa lễ hội năm ấy, bố mẹ luôn nắm tay con qua bao mùa xuân.',
+        rotate: '1.8deg',
+        tape: 'green'
+      },
+      {
+        src: 'AF64D163-6690-491F-BDC2-CF15C2E12B2C.png',
+        caption: 'Tuổi thơ ríu rít của anh em con, lớn lên dưới mái nhà đầy ắp tiếng cười của mẹ.',
+        rotate: '-1.5deg',
+        tape: ''
+      },
+      {
+        src: 'FBDFE201-6707-41DF-950B-1B55561EB3EE.png',
+        caption: 'Xuân Quý Mão rộn ràng — bốn mẹ con cùng lưu giữ nụ cười đầu năm.',
+        rotate: '2deg',
+        tape: 'green'
+      },
+      {
+        src: 'B2DCA395-6AD8-42D3-B256-F812172C993C.png',
+        caption: 'Út cưng tinh nghịch — niềm vui nho nhỏ mỗi ngày của mẹ.',
+        rotate: '-2.2deg',
+        tape: ''
+      },
+      {
+        src: 'ACCD8925-264C-4CBF-A7B2-0C5BC7DED21E.png',
+        caption: "Khoảnh khắc ngọt ngào của bố mẹ — áng văn đẹp nhất mang tên 'Gia đình'.",
+        rotate: '1.5deg',
+        tape: 'green'
+      },
+      {
+        src: 'E343FA9B-2E92-41A5-83A9-63E8BA50419B.png',
+        caption: 'Đầu xuân đi lễ chùa — chỉ mong đại gia đình mình mãi sum vầy như thế.',
+        rotate: '-1.8deg',
+        tape: ''
+      },
+      {
+        src: '409B9E02-6C8E-4776-AF8F-8321631748C2.png',
+        caption: 'Con đã lớn khôn cao hơn mẹ rồi, nhưng mãi luôn là đứa con bé bỏng của mẹ.',
+        rotate: '2.2deg',
+        tape: 'green'
+      },
+      {
+        src: '2B4203A6-638A-448A-A067-C6015450F1BC.png',
+        caption: 'Bó hoa nhỏ thay ngàn lời muốn nói: Chúc mẹ tuổi 39 thật rực rỡ và hạnh phúc!',
+        rotate: '-1.2deg',
+        tape: ''
+      }
+    ];
+
+    // Các câu nhắn ngọt ngào cho góc thả tim
+    const LOVE_QUOTES = [
+      '“Mẹ mãi xinh đẹp như tuổi đôi mươi nhé!”',
+      '“Dạy văn thật vui và ít đau họng nhé cô giáo!”',
+      '“Cảm ơn mẹ vì những bữa cơm ấm nóng!”',
+      '“Chúc mẹ một mùa Giáng Sinh an lành!”',
+      '“Cả nhà thương mẹ nhất trên đời!”',
+      '“Tuổi 39 ngập tràn bình an và tiếng cười!”'
+    ];
+
+    /* ================= 1. TUYẾT RƠI NHẸ BẰNG CANVAS ================= */
+    const snowCanvas = document.getElementById('snow-canvas');
+    const snowCtx = snowCanvas.getContext('2d');
+    let snowflakes = [];
+
+    function resizeCanvas() {
+      snowCanvas.width = window.innerWidth;
+      snowCanvas.height = window.innerHeight;
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+
+    function initSnow() {
+      snowflakes = [];
+      const count = Math.min(75, Math.floor(window.innerWidth / 18));
+      for (let i = 0; i < count; i++) {
+        snowflakes.push({
+          x: Math.random() * snowCanvas.width,
+          y: Math.random() * snowCanvas.height,
+          r: Math.random() * 2.6 + 1,
+          speed: Math.random() * 0.8 + 0.35,
+          drift: Math.random() * 0.5 - 0.25,
+          opacity: Math.random() * 0.55 + 0.25
+        });
+      }
+    }
+
+    function drawSnow() {
+      snowCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+      for (const f of snowflakes) {
+        snowCtx.beginPath();
+        snowCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        snowCtx.fillStyle = `rgba(253, 248, 240, ${f.opacity})`;
+        snowCtx.fill();
+        f.y += f.speed;
+        f.x += f.drift + Math.sin(f.y * 0.01) * 0.2;
+        if (f.y > snowCanvas.height) {
+          f.y = -5;
+          f.x = Math.random() * snowCanvas.width;
+        }
+      }
+      requestAnimationFrame(drawSnow);
+    }
+
+    /* ================= 2. PHÁO GIẤY LẤP LÁNH (CONFETTI) ================= */
+    const confettiCanvas = document.getElementById('confetti-canvas');
+    const confettiCtx = confettiCanvas.getContext('2d');
+    let confettis = [];
+
+    function launchConfetti(amount = 90) {
+      const colors = ['#f0d78c', '#d4af37', '#a4242c', '#fdf8f0', '#275943'];
+      for (let i = 0; i < amount; i++) {
+        confettis.push({
+          x: confettiCanvas.width * (0.25 + Math.random() * 0.5),
+          y: confettiCanvas.height * 0.35,
+          vx: (Math.random() - 0.5) * 11,
+          vy: -Math.random() * 10 - 3,
+          size: Math.random() * 7 + 4,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rotation: Math.random() * 360,
+          vRot: (Math.random() - 0.5) * 10,
+          alpha: 1
+        });
+      }
+    }
+
+    function drawConfetti() {
+      confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      for (let i = confettis.length - 1; i >= 0; i--) {
+        const c = confettis[i];
+        c.x += c.vx;
+        c.y += c.vy;
+        c.vy += 0.25; // trọng lực nhẹ
+        c.rotation += c.vRot;
+        c.alpha -= 0.008;
+
+        confettiCtx.save();
+        confettiCtx.translate(c.x, c.y);
+        confettiCtx.rotate((c.rotation * Math.PI) / 180);
+        confettiCtx.globalAlpha = Math.max(0, c.alpha);
+        confettiCtx.fillStyle = c.color;
+        confettiCtx.fillRect(-c.size / 2, -c.size / 2, c.size, c.size * 0.65);
+        confettiCtx.restore();
+
+        if (c.alpha <= 0 || c.y > confettiCanvas.height + 20) {
+          confettis.splice(i, 1);
+        }
+      }
+      requestAnimationFrame(drawConfetti);
+    }
+
+    /* ================= 3. HỘP NHẠC "HAPPY BIRTHDAY" (WEB AUDIO API) ================= */
+    let audioCtx = null;
+    let isPlaying = false;
+    let musicTimer = null;
+
+    const NOTES = {
+      C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23,
+      G4: 392.00, A4: 440.00, Bb4: 466.16, C5: 523.25,
+      D5: 587.33, E5: 659.25, F5: 698.46
+    };
+
+    const MELODY = [
+      ['C4', 0.35], ['C4', 0.2], ['D4', 0.55], ['C4', 0.55], ['F4', 0.55], ['E4', 1.0],
+      ['C4', 0.35], ['C4', 0.2], ['D4', 0.55], ['C4', 0.55], ['G4', 0.55], ['F4', 1.0],
+      ['C4', 0.35], ['C4', 0.2], ['C5', 0.55], ['A4', 0.55], ['F4', 0.55], ['E4', 0.55], ['D4', 0.9],
+      ['Bb4', 0.35], ['Bb4', 0.2], ['A4', 0.55], ['F4', 0.55], ['G4', 0.55], ['F4', 1.2]
+    ];
+
+    function playBellTone(freq, duration) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.11, audioCtx.currentTime + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + duration + 0.05);
+    }
+
+    function playMelodyLoop(index = 0) {
+      if (!isPlaying) return;
+      const [note, dur] = MELODY[index];
+      playBellTone(NOTES[note], dur * 1.4);
+      const next = (index + 1) % MELODY.length;
+      musicTimer = setTimeout(() => playMelodyLoop(next), dur * 700 + (next === 0 ? 1200 : 0));
+    }
+
+    function startMusic() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        audioCtx = new AudioContext();
+      }
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      isPlaying = true;
+      updateMusicUI();
+      clearTimeout(musicTimer);
+      playMelodyLoop(0);
+    }
+
+    function stopMusic() {
+      isPlaying = false;
+      clearTimeout(musicTimer);
+      updateMusicUI();
+    }
+
+    function updateMusicUI() {
+      const icon = document.getElementById('music-icon');
+      const label = document.getElementById('music-label');
+      if (isPlaying) {
+        icon.textContent = '🔊';
+        label.textContent = 'Tắt nhạc';
+      } else {
+        icon.textContent = '🎵';
+        label.textContent = 'Bật nhạc';
+      }
+    }
+
+    document.getElementById('music-toggle').addEventListener('click', () => {
+      if (isPlaying) stopMusic();
+      else startMusic();
+    });
+
+    /* ================= 4. MỞ HỘP QUÀ ================= */
+    const giftOverlay = document.getElementById('gift-overlay');
+    const giftBox = document.getElementById('gift-box');
+    const openGiftBtn = document.getElementById('open-gift-btn');
+    const mainContent = document.getElementById('main-content');
+    let giftOpened = false;
+
+    function openGift() {
+      if (giftOpened) return;
+      giftOpened = true;
+      giftBox.classList.add('opened');
+      launchConfetti(120);
+      startMusic();
+
+      setTimeout(() => {
+        giftOverlay.style.opacity = '0';
+        giftOverlay.style.pointerEvents = 'none';
+        mainContent.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          mainContent.classList.remove('opacity-0', 'translate-y-6');
+        });
+        setTimeout(() => {
+          giftOverlay.style.display = 'none';
+        }, 950);
+      }, 650);
+    }
+
+    giftBox.addEventListener('click', openGift);
+    openGiftBtn.addEventListener('click', openGift);
+
+    /* ================= 5. THỔI NẾN BÁNH KEM ================= */
+    const blowBtn = document.getElementById('blow-btn');
+    const relightBtn = document.getElementById('relight-btn');
+    const cakeSvg = document.getElementById('cake-svg');
+    const wishMessage = document.getElementById('wish-message');
+    const flames = document.querySelectorAll('.candle-flame');
+    const smokes = document.querySelectorAll('.smoke-puff');
+    let blownOut = false;
+
+    function blowCandles() {
+      if (blownOut) return;
+      blownOut = true;
+      flames.forEach((f) => f.classList.add('extinguished'));
+      smokes.forEach((s) => {
+        s.classList.remove('active');
+        void s.offsetWidth;
+        s.classList.add('active');
+      });
+      launchConfetti(95);
+      wishMessage.classList.remove('hidden');
+      blowBtn.classList.add('hidden');
+      relightBtn.classList.remove('hidden');
+    }
+
+    function relightCandles() {
+      blownOut = false;
+      flames.forEach((f) => f.classList.remove('extinguished'));
+      smokes.forEach((s) => s.classList.remove('active'));
+      wishMessage.classList.add('hidden');
+      blowBtn.classList.remove('hidden');
+      relightBtn.classList.add('hidden');
+    }
+
+    blowBtn.addEventListener('click', blowCandles);
+    cakeSvg.addEventListener('click', blowCandles);
+    relightBtn.addEventListener('click', relightCandles);
+
+    /* ================= 6. MỞ PHONG THƯ TAY ================= */
+    const envelopeCard = document.getElementById('envelope-card');
+    const letterContent = document.getElementById('letter-content');
+    const envelopeHint = document.getElementById('envelope-hint');
+    let letterOpen = false;
+
+    envelopeCard.addEventListener('click', () => {
+      letterOpen = !letterOpen;
+      if (letterOpen) {
+        letterContent.classList.remove('hidden');
+        envelopeHint.textContent = 'Chạm lại để gấp thư';
+        launchConfetti(45);
+        setTimeout(() => {
+          letterContent.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 120);
+      } else {
+        letterContent.classList.add('hidden');
+        envelopeHint.textContent = 'Nhấn vào đây để mở lá thư yêu thương';
+      }
+    });
+
+    /* ================= 7. RENDER ALBUM 9 ẢNH POLAROID & LIGHTBOX ================= */
+    const polaroidGrid = document.getElementById('polaroid-grid');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+
+    PHOTOS.forEach((photo, idx) => {
+      const card = document.createElement('article');
+      card.className = 'polaroid cursor-pointer';
+      card.style.transform = `rotate(${photo.rotate})`;
+      card.innerHTML = `
+        <div class="washi-tape ${photo.tape}"></div>
+        <div class="w-full aspect-[4/5] overflow-hidden rounded-sm bg-parchment-warm mb-3.5 border border-ink/10">
+          <img
+            src="${photo.src}"
+            alt="Kỷ niệm gia đình ${idx + 1}"
+            loading="lazy"
+            class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105"
+          />
+        </div>
+        <p class="font-body italic text-ink/90 text-sm leading-relaxed text-center px-1">
+          “${photo.caption}”
+        </p>
+      `;
+      card.addEventListener('click', () => {
+        lightboxImg.src = photo.src;
+        lightboxCaption.textContent = `“${photo.caption}”`;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+      });
+      polaroidGrid.appendChild(card);
+    });
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+    }
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    /* ================= 8. GÓC THẢ TIM GỬI MẸ ================= */
+    const loveBtn = document.getElementById('love-btn');
+    const loveCountEl = document.getElementById('love-count');
+    const loveQuoteEl = document.getElementById('love-quote');
+    let loveCount = 39;
+    let quoteIdx = 0;
+
+    function spawnHearts(x, y) {
+      const symbols = ['❤️', '💖', '✨', '❄️', '💛'];
+      for (let i = 0; i < 10; i++) {
+        const el = document.createElement('span');
+        el.className = 'floating-heart text-2xl';
+        el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        el.style.left = `${x + (Math.random() - 0.5) * 140}px`;
+        el.style.top = `${y - 10 + (Math.random() - 0.5) * 40}px`;
+        el.style.animationDuration = `${1.8 + Math.random() * 1.1}s`;
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 2900);
+      }
+    }
+
+    loveBtn.addEventListener('click', (e) => {
+      loveCount += 1;
+      loveCountEl.textContent = loveCount;
+      quoteIdx = (quoteIdx + 1) % LOVE_QUOTES.length;
+      loveQuoteEl.textContent = LOVE_QUOTES[quoteIdx];
+      const rect = loveBtn.getBoundingClientRect();
+      spawnHearts(rect.left + rect.width / 2, rect.top);
+    });
+
+    /* ================= KHỞI TẠO ================= */
+    window.addEventListener('resize', () => {
+      resizeCanvas();
+      initSnow();
+    });
+
+    window.addEventListener('load', () => {
+      resizeCanvas();
+      initSnow();
+      drawSnow();
+      drawConfetti();
+    });
+  </script>
+</body>
+</html>
